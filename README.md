@@ -36,7 +36,7 @@ A configurable timer that closes an external switch at a set interval to emulate
 - Контроллер: Arduino / клон LGT8
 - Дисплей: LCD1602, без интерфейсной платы
 - Ключ: MOSFET-модуль
-- Кнопки: промышленные, включая большую красную кнопку сброса
+- Кнопки: промышленные антивандальные
 - Разъём педали: XT60
 - Питание: круглый DC-разъём
 - Корпус: 3D-печать
@@ -126,7 +126,7 @@ A small configurable timer that closes an external switch at a set interval to e
 - Controller: Arduino / LGT8 clone
 - Display: LCD1602, no interface board
 - Switch: MOSFET module
-- Buttons: industrial-grade, including a large red reset button
+- Buttons: industrial-grade, anti-vandal
 - Pedal connector: XT60
 - Power: round DC jack
 - Enclosure: 3D-printed
